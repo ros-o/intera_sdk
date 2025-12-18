@@ -44,6 +44,6 @@
   <exec_depend>intera_core_msgs</exec_depend>
   <exec_depend>intera_motion_msgs</exec_depend>
   <exec_depend>intera_interface</exec_depend>
-  <exec_depend>joystick_drivers</exec_depend>
+  <exec_depend>joy</exec_depend>
 
 </package>
