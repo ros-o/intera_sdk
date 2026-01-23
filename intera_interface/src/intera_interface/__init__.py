@@ -34,4 +34,7 @@ from .settings import (
     VERSIONS_SDK2ROBOT,
     VERSIONS_SDK2GRIPPER,
 )
-from .tip_selector import TipSelector
+
+# This requires motor_control_msgs which is apparently not publically available?
+# so comment this out in the default module
+#from .tip_selector import TipSelector
